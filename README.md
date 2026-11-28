@@ -56,7 +56,7 @@ I build tools, mods, and small utilities for the games and software I use.
   <tbody>
      <tr>
         <td width="150" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_Anomaly_UI_Studio">Anomaly UI Studio</a></td>
-        <td>A Rust/egui editor for inspecting XML layouts, adjusting rectangles visually, and exporting changes.</td>
+        <td>A Rust and egui-based editor designed for various XML and LTX workflows.</td>
     </tr>
     <tr>
       <td width="255" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_stalker_anomaly">Crispy S.T.A.L.K.E.R. Anomaly</a></td>
