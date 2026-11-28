@@ -54,6 +54,10 @@ I build tools, mods, and small utilities for the games and software I use.
 
 <table>
   <tbody>
+     <tr>
+        <td width="150" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_Anomaly_UI_Studio">Anomaly UI Studio</a></td>
+        <td>A Rust/egui editor for inspecting XML layouts, adjusting rectangles visually, and exporting changes.</td>
+    </tr>
     <tr>
       <td width="255" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_stalker_anomaly">Crispy S.T.A.L.K.E.R. Anomaly</a></td>
       <td>Fixes, compatibility patches, and small mods for Anomaly.</td>
@@ -88,10 +92,6 @@ I build tools, mods, and small utilities for the games and software I use.
 ### Work in progress
 
 <table>
-    <tr>
-        <td width="150" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_Anomaly_UI_Studio">Anomaly UI Studio</a></td>
-        <td>A Rust/egui editor for inspecting Anomaly XML layouts, adjusting rectangles visually, and exporting changes.</td>
-    </tr>
     <tr>
         <td><a href="https://github.com/SBDG-0/crispy_KsEditor-"></a>KsEditor+</td>
         <td>A rebuild of ksEditorAt for model, material, and track editing. Feature and rendering parity is still in progress.</td>
