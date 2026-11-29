@@ -41,13 +41,13 @@
 
 ## 📝
 -->
-I build tools, mods, and small utilities for the games and software I use.
+I build tools, mods, and small utilities for the games and software.
 
 ### 
 
 - **S.T.A.L.K.E.R. Anomaly:** visual tools for XML layouts and icon configuration, plus patches and small mods.
 - **Assetto Corsa:** CSP Lua apps and a Rust rebuild of the community-modified ksEditorAt.
-- **Mod Organizer 2:** custom stylesheets and a visual reference for choosing and assigning icons.
+- **Mod Organizer 2:** custom stylesheets and plugins.
 - **Windows utilities:** small scripts that simplify everyday file operations.
 
 ## Projects
