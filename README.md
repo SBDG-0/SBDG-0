@@ -41,7 +41,7 @@
 
 ## 📝
 -->
-I build tools, mods, and small utilities for the games and software.
+I build tools, mods, and small utilities for games and software.
 
 ### 
 
