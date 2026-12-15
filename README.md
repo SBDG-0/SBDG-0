@@ -59,11 +59,11 @@ I build tools, mods, and small utilities for games and software.
       <td>A Rust- and egui-based editor designed for XML and LTX workflows, tailored to the file architecture of the <a href="https://cop.stalker-game.com/">S.T.A.L.K.E.R.</a> game series.</td>
     </tr>
     <tr>
-      <td width="150" nowrap="nowrap"><a href="https://github.io">Kenshi UI Editor</a></td>
+      <td width="150" nowrap="nowrap"><a href="https://sbdg-0.github.io/crispy_kenshi_layout_editor">Kenshi UI Editor</a></td>
       <td>A browser editor for <a href="https://lofigames.com/">Kenshi</a>'s UI. Preview .layout and .xml files, move and resize widgets on a live canvas, or edit their XML without launching the game.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_mhwilds_save_backup">Monster Hunter Wilds - Save Game Auto Backup</a></td>
+      <td><a href="https://github.com/SBDG-0/crispy_mhwilds_save_backup">Monster Hunter Wilds - Save Game Auto Backup Tool</a></td>
       <td>A Windows tool for automated and manual save-game backups, designed for <a href="https://www.monsterhunter.com/wilds/en-us/">Monster Hunter Wilds.</a></td>
     </tr>
     <tr>
@@ -71,23 +71,23 @@ I build tools, mods, and small utilities for games and software.
       <td>A Windows <a href="https://www.modorganizer.org/">Mod Organizer 2</a> plugin to create, manage, and view directory junctions.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_external_file_manager">Mod Organizer 2 - External File Manager</a></td>
+      <td nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_external_file_manager">Mod Organizer 2 - External File Manager</a></td>
       <td>Opens Mod Organizer 2 folders directly in OneCommander or another configured file manager.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_stylesheets">Mod Organizer 2 Stylesheets</a></td>
+      <td><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_stylesheets">Mod Organizer 2 - Stylesheets</a></td>
       <td>Custom QSS stylesheets and icons for Mod Organizer 2.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com">Redact Filenames on Right-Click</a></td>
+      <td><a href="https://github.com/SBDG-0/redact_filenames_on_rightclick">Redact Filenames on Right-Click</a></td>
       <td>A Windows context-menu utility for randomizing file and folder names.</td>
     </tr>
     <tr>
-      <td width="255" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_STALKER_Anomaly">S.T.A.L.K.E.R. Anomaly Collection</a></td>
+      <td width="150" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_STALKER_Anomaly">S.T.A.L.K.E.R. Anomaly - Mod Collection</a></td>
       <td>Fixes, compatibility patches, and small mods for <a href="https://www.moddb.com/mods/stalker-anomaly">S.T.A.L.K.E.R. Anomaly.</a></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_Assetto_Corsa">Assetto Corsa Apps</a></td>
+      <td><a href="https://github.com/SBDG-0/crispy_Assetto_Corsa">Assetto Corsa - App Collection</a></td>
       <td>Lua apps for audio, cameras, driver tags, force feedback, pedals, setups, and teleporting. Built for <a href="https://assettocorsa.gg/">Assetto Corsa</a> </td>
     </tr>
   </tbody>
