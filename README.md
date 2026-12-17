@@ -79,7 +79,7 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
       <td>A Python and PyQt6 plugin for managing Windows directory junctions across multiple <a href="https://www.modorganizer.org/">Mod Organizer 2</a> instances, allowing mods to be shared without duplicating files.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_external_file_manager">Mod Organizer 2 - External File Manager</a></td>
+      <td nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_ModOrganizer2_external_file_manager">Mod Organizer 2 - External File Manager</a></td>
       <td>A plugin that redirects Mod Organizer 2's native folder-opening commands to OneCommander or another configurable external file manager.</td>
     </tr>
     <tr>
@@ -126,8 +126,11 @@ For project questions, bug reports, or suggestions, please use the relevant repo
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;
 Programming and scripting
+&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -146,6 +149,7 @@ Web and interface development
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;
 Development environment
+&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
