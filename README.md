@@ -131,9 +131,6 @@ For project questions, bug reports, or suggestions, please use the relevant repo
 &nbsp;&nbsp;&nbsp;&nbsp;
 ![Development](https://skillicons.dev/icons?i=dotnet,windows,visualstudio,vscode,git,github)
 &nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;
 ![Game Development](https://skillicons.dev/icons?i=blender,unity,unreal)
 
 My current projects primarily use **Rust**, **Python**, **Lua**, **JavaScript**, and **PowerShell**, alongside **HTML/CSS**, **QSS**, **XML**, **LTX**, and **JSON**.
