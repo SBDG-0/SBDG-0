@@ -133,7 +133,7 @@ Programming and scripting
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;
+&nbsp;&nbsp;
 Web and interface development
 
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -151,7 +151,7 @@ Development environment
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;
+&nbsp;&nbsp;
 Game development and modding
 
 &nbsp;&nbsp;&nbsp;&nbsp;
