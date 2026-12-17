@@ -1,5 +1,13 @@
 > ✉️ Contact: [savagebulldog.og@gmail.com](mailto:savagebulldog.og@gmail.com)
 
+<!--
+### 🛠️
+
+## 📝
+-->
+
+I develop tools, mods, editors, and utilities for games and software, with a focus on modding workflows, interface customization, automation, and quality-of-life improvements.
+
 <table align="right">
   <tr>
     <th align="center">Other Platforms</th>
@@ -40,14 +48,6 @@
     </td>
   </tr>
 </table>
-
-<!--
-### 🛠️
-
-## 📝
--->
-
-I develop tools, mods, editors, and utilities for games and software, with a focus on modding workflows, interface customization, automation, and quality-of-life improvements.
 
 ### What I work on
 
