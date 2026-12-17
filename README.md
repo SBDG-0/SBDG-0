@@ -124,35 +124,9 @@ For project questions, bug reports, or suggestions, please use the relevant repo
 ## Languages and tools
 
 &nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;
-Programming and scripting
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;
-Web and interface development
-
-&nbsp;&nbsp;&nbsp;&nbsp;
 ![Languages](https://skillicons.dev/icons?i=rust,python,lua,js,cs,powershell)
 &nbsp;&nbsp;&nbsp;&nbsp;
 ![Web](https://skillicons.dev/icons?i=html,css,angular,react,qt)
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;
-Development environment
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;
-Game development and modding
 
 &nbsp;&nbsp;&nbsp;&nbsp;
 ![Development](https://skillicons.dev/icons?i=dotnet,windows,visualstudio,vscode,git,github)
