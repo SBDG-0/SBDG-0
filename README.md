@@ -62,7 +62,7 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
 <table>
   <tbody>
     <tr>
-      <td width="150"><a href="https://github.com/VlcekM/MeitouClient">Meitou Client - Contributions</a><br><a href="https://github.com/VlcekM/MeitouClient/pulls?q=is%3Apr+author%3ASBDG-0">My pull requests ↗</a></td>
+      <td width="150"><a href="https://github.com/VlcekM/MeitouClient">Meitou Client - Contributions</a><br><a href="https://github.com/VlcekM/MeitouClient/pulls?q=is%3Apr+author%3ASBDG-0">pull requests ↗</a></td>
       <td>Keybind tools, UI improvements, multiplayer fixes, and launcher features for Kenshi’s C#/.NET reimplementation.</td>
     </tr>
     <tr>
@@ -74,7 +74,7 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
       <td>A native Rust and egui application combining visual XML UI layout editing, texture atlas previews, and XML/LTX icon definition editing, tailored to the file architecture of the <a href="https://cop.stalker-game.com/">S.T.A.L.K.E.R.</a> game series.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_kenshi_layout_editor">Kenshi UI Layout Editor</a><br><a href="https://sbdg-0.github.io/crispy_kenshi_layout_editor/">Open Web Editor ↗</a></td>
+      <td><a href="https://github.com/SBDG-0/crispy_kenshi_layout_editor">Kenshi UI Layout Editor</a><br><a href="https://sbdg-0.github.io/crispy_kenshi_layout_editor/">Web Editor ↗</a></td>
       <td>A browser-based editor for <a href="https://lofigames.com/">Kenshi</a> UI modding, featuring live layout previews, visual widget editing, XML editing, texture and skin support, and custom dependency management.</td>
     </tr>
     <tr>
