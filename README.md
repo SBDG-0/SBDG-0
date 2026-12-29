@@ -62,20 +62,20 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
 <table>
   <tbody>
     <tr>
-      <td width="150" nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_Anomaly_UI_Studio">Anomaly Studio</a></td>
+      <td width="150"><a href="https://github.com/VlcekM/MeitouClient">Meitou Client - Contributions</a><br><a href="https://github.com/VlcekM/MeitouClient/pulls?q=is%3Apr+author%3ASBDG-0">My pull requests ↗</a></td>
+      <td>Keybind tools, UI improvements, multiplayer fixes, and launcher features for Kenshi’s C#/.NET reimplementation.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SBDG-0/crispy_MeitouClient_code_mods">Meitou Client - Code Mods</a></td>
+      <td>Gameplay and quality-of-life mods for Meitou Client, with multiplayer support and Steam Workshop releases.</td>
+    </tr>
+    <tr>
+      <td nowrap="nowrap"><a href="https://github.com/SBDG-0/crispy_Anomaly_UI_Studio">Anomaly Studio</a></td>
       <td>A native Rust and egui application combining visual XML UI layout editing, texture atlas previews, and XML/LTX icon definition editing, tailored to the file architecture of the <a href="https://cop.stalker-game.com/">S.T.A.L.K.E.R.</a> game series.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/SBDG-0/crispy_kenshi_layout_editor">Kenshi UI Layout Editor</a><br><a href="https://sbdg-0.github.io/crispy_kenshi_layout_editor/">Open Web Editor ↗</a></td>
       <td>A browser-based editor for <a href="https://lofigames.com/">Kenshi</a> UI modding, featuring live layout previews, visual widget editing, XML editing, texture and skin support, and custom dependency management.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/VlcekM/MeitouClient">Meitou Client - Contributions</a><br><a href="https://github.com/VlcekM/MeitouClient/pulls?q=is%3Apr+author%3ASBDG-0">My pull requests ↗</a></td>
-      <td>Contributions to the C#/.NET reimplementation of Kenshi, including an interactive keybind overview, control assignment and search improvements, multiplayer storage-transfer fixes, and launcher version management.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SBDG-0/crispy_MeitouClient_code_mods">Meitou Client - Code Mods</a></td>
-      <td>Gameplay and quality-of-life code mods with multiplayer support: Cannibalism, Lost Property Barrel, Nitoryu dual wielding, Skill Level Up Info, and Sparring. Includes maintained ports and original additions, available individually through Steam Workshop.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/SBDG-0/crispy_mhwilds_save_backup">Monster Hunter Wilds - Save Game Auto Backup Tool</a></td>
