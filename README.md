@@ -51,11 +51,10 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
 
 ### What I work on
 
-- **Kenshi:** browser-based UI layout editing and game modifications.
+- **Kenshi:** browser-based UI layout editing, contributions to Meitou Client, and gameplay and quality-of-life code mods with multiplayer support.
 - **S.T.A.L.K.E.R. Anomaly:** visual UI and icon editors, compatibility patches, and quality-of-life mods.
 - **Assetto Corsa:** CSP Lua apps and a native rebuild of ksEditorAt.
 - **Mod Organizer 2:** plugins, workflow improvements, custom stylesheets, and icons.
-- **SPT:** customization and mod addons.
 - **Windows utilities:** file management, automation, and save-game backup tools.
 
 ## Projects
@@ -69,6 +68,14 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
     <tr>
       <td><a href="https://github.com/SBDG-0/crispy_kenshi_layout_editor">Kenshi UI Layout Editor</a><br><a href="https://sbdg-0.github.io/crispy_kenshi_layout_editor/">Open Web Editor ↗</a></td>
       <td>A browser-based editor for <a href="https://lofigames.com/">Kenshi</a> UI modding, featuring live layout previews, visual widget editing, XML editing, texture and skin support, and custom dependency management.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/VlcekM/MeitouClient">Meitou Client - Contributions</a><br><a href="https://github.com/VlcekM/MeitouClient/pulls?q=is%3Apr+author%3ASBDG-0">My pull requests ↗</a></td>
+      <td>Contributions to the C#/.NET reimplementation of Kenshi, including an interactive keybind overview, control assignment and search improvements, multiplayer storage-transfer fixes, and launcher version management.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SBDG-0/crispy_MeitouClient_code_mods">Meitou Client - Code Mods</a></td>
+      <td>Gameplay and quality-of-life code mods with multiplayer support: Cannibalism, Lost Property Barrel, Nitoryu dual wielding, Skill Level Up Info, and Sparring. Includes maintained ports and original additions, available individually through Steam Workshop.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/SBDG-0/crispy_mhwilds_save_backup">Monster Hunter Wilds - Save Game Auto Backup Tool</a></td>
@@ -97,10 +104,6 @@ I develop tools, mods, editors, and utilities for games and software, with a foc
     <tr>
       <td><a href="https://github.com/SBDG-0/crispy_Assetto_Corsa">Assetto Corsa - App Collection</a></td>
       <td>A collection of CSP Lua apps for audio and car controls, cameras, driver tags, force feedback, pedal overlays, setup management, and teleporting in <a href="https://assettocorsa.gg/">Assetto Corsa</a>.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SBDG-0/spt_miyako_names_portrait">SPT - Miyako Carry Service Addon</a></td>
-      <td>A customization addon for the Miyako Carry Service trader mod, featuring a replacement trader portrait and an expanded support PMC name pool.</td>
     </tr>
   </tbody>
 </table>
